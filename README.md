@@ -1,5 +1,9 @@
 <a name="readme-top"></a>
 
+> [!NOTE]
+> Stable Boy is now archived. Back in the day it was an attempt to see how Stable Diffusion could be integrated into GIMP. But it's quite dated by now: it only runs on GIMP 2.10 and it's tied to AUTOMATIC1111's Stable Diffusion WebUI. At the same time, Stable Diffusion and its cousins are now available in so many editing and design applications, with much more bells and whistles, so you can really pick your tool of choice. If you're still looking for something that runs on GIMP 3, have a look at [OpenFill](https://github.com/beckettharriman/openfill).
+> <p/> Thanks for all your support!
+
 <div>
 <h1 align="center">Stable Boy</h1>
   <p align="center">
@@ -143,8 +147,6 @@ Distributed under the GNU General Public License v3.0. See file [`COPYING`](COPY
 ## Contact
 
 Mail: thndrbrrr@gmail.com
-
-Mastodon: [@torben@mastodon.sdf.org](https://mastodon.sdf.org/@torben)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
